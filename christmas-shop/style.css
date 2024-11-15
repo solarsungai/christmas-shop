@@ -102,7 +102,7 @@ h1 {
     text-align: center;
 }
 
-.logo-button {
+.button {
     width: 235px;
     height: 56px;
     font-size: 12px;
@@ -212,7 +212,7 @@ h1 {
     gap: 12px;
 }
 
-.slider-caption {
+.caption {
     font-family: 'Allura';
     font-weight: 400;
     font-size: 24px;
@@ -483,13 +483,187 @@ h1 {
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+}
+
+.CTA-background {
+    width: 100%;
+    height: 100%;
+    background-image: url('img/bg-forest.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.CTA-container {
+    width: 426px;
+    height: 428px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.CTA-header {
+    font-size: 24px;
+    line-height: 36.48px;
+    letter-spacing: 0.16em;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.timer {
+    width: 344px;
+    height: 72px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+.timer-section-1, .timer-section-2,
+.timer-section-3, .timer-section-4 {
+    width: 80px;
+    height: 52px;
+    position: relative;
+    margin-bottom: 4px;
+}
+
+
+.timer-section-2::before, .timer-section-3::before,
+.timer-section-4::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 1px;
+    top: 24px;
+    left: -10px;
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: rotate(90deg);
+}
+
+.timer-number {
+    font-size: 24px;
+    line-height: 36.48px;
+    letter-spacing: 0.16em;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.timer-text {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 15.6px;
+    letter-spacing: 0.05em;
+    color: #FFFFFF;
+    text-align: center;
 }
 
 .footer {
     width: 100%;
     height: 496px;
     background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-container {
+    width: 88.66%;
+    height: 75.81%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+}
+
+.footer-cards {
+    width: 100%;
+    height: 204px;
+    display: flex;
+    gap: 12px;
+}
+
+.footer-card {
+    width: 32.68%;
+    height: 100%;
+    background-color: #ECF3F8;
+}
+
+.footer-text {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.socials {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.socials-container {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.telegram {
+    width: 24px;
+    height: 24px;
+    background-image: url('svg/telegram.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.facebook {
+    width: 24px;
+    height: 24px;
+    background-image: url('svg/facebook.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.instagram {
+    width: 24px;
+    height: 24px;
+    background-image: url('svg/instagram.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.x-social {
+    width: 24px;
+    height: 24px;
+    background-image: url('svg/x-social.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.footer-copyright {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 23.68px;
+    text-align: center;
+}
+
+.footer-caption {
+    font-family: 'Allura';
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 24px;
+    letter-spacing: 0.05em;
+    text-align: center;
 }
