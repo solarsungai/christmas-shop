@@ -592,6 +592,45 @@ h1 {
     width: 32.68%;
     height: 100%;
     background-color: #ECF3F8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact-image-1, .contact-image-2,
+.contact-image-3 {
+    width: 80px;
+    height: 80px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.contact-image-1 {
+    background-image: url('svg/santa-claus.svg');
+}
+
+.contact-image-2 {
+    background-image: url('svg/christmas-tree.svg');
+}
+
+.contact-image-3 {
+    background-image: url('svg/snake.svg');
+}
+
+.contact-text {
+    font-size: 24px;
+    line-height: 36.48px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.contact-appeal {
+    font-size: 16px;
+    line-height: 24.32px;
+    letter-spacing: 0.08em;
 }
 
 .footer-text {
