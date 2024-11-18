@@ -6,7 +6,7 @@
     <title>Christmas shop</title>
     <link rel="stylesheet" href="reset.css">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="assets/favicon.ico">
+    <link rel="icon" href="svg/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -15,15 +15,15 @@
     <div class="container">
         <header class="header">
             <div class="header-container">
-                <div class="logo">
+                <a href="index.html" class="logo">
                     <div class="logo-ico"></div>
                     <div class="logo-text">THE GIFTS</div>
-                </div>
+                </a>
                 <ul class="navigation">
-                    <li class="menu-element">GIFTS</li>
-                    <li class="menu-element">ABOUT</li>
-                    <li class="menu-element">BEST</li>
-                    <li class="menu-element">CONTACTS</li>
+                    <li class="menu-element"><a href="gifts.html">GIFTS</a></li>
+                    <li class="menu-element"><a href="#about-section">ABOUT</a></li>
+                    <li class="menu-element"><a href="#best-gifts-section">BEST</a></li>
+                    <li class="menu-element"><a href="#contacts">CONTACTS</a></li>
                 </ul>
             </div>
         </header>
@@ -33,12 +33,12 @@
                     <div class="hero-text">
                         <div class="hero-caption">Merry Christmas</div>
                         <h1 class="logo-header">Gift yourself the magic of new possibilities</h1>
-                        <button class="button">Explore Magical Gifts</button>
+                        <a href="gifts.html" class="button">Explore Magical Gifts</a>
                         <div class="hero-caption">and Happy New Year</div>
                     </div>
                 </div>
             </section>
-            <section class="about">
+            <section id="about-section" class="about">
                 <div class="about-container">
                     <div class="about-text">
                         <div class="about-text-container">
@@ -72,7 +72,7 @@
                     </div>
                 </div>
             </section>
-            <section class="best-gifts">
+            <section id="best-gifts-section" class="best-gifts">
                 <div class="best-gifts-container">
                     <div class="best-gifts-title">
                         <div class="best-gifts-caption">Best Gifts</div>
@@ -114,7 +114,7 @@
                 <div class="CTA-background">
                     <div class="CTA-container">
                         <h2 class="CTA-header">Ready to start your journey to a better version of yourself?</h2>
-                        <button class="button">Explore Magical Gifts</button>
+                        <a href="gifts.html" class="button">Explore Magical Gifts</a>
                         <div class="caption">The New Year is Coming Soon...</div>
                         <div class="timer">
                             <div class="timer-section-1">
@@ -138,34 +138,34 @@
                 </div>
             </section>
         </main>
-        <footer class="footer">
+        <footer id="contacts" class="footer">
             <div class="footer-container">
                 <div class="footer-cards">
-                    <div class="footer-card">
+                    <a href="tel:+375291112233" class="footer-card">
                         <div class="contact-image-1"></div>
                         <div class="contact-text">+375 (29) 111-22-33</div>
                         <div class="contact-appeal">CALL US</div>
-                    </div>
-                    <div class="footer-card">
+                    </a>
+                    <a href="https://www.google.com/maps?q=Lapland,Finland" target="_blank" class="footer-card">
                         <div class="contact-image-2"></div>
                         <div class="contact-text">Magic forest</div>
                         <div class="contact-appeal">MEET US</div>
-                    </div>
-                    <div class="footer-card">
+                    </a>
+                    <a href="mailto:gifts@magic.com" class="footer-card">
                         <div class="contact-image-3"></div>
                         <div class="contact-text">gifts@magic.com</div>
                         <div class="contact-appeal">WRITE US</div>
-                    </div>
+                    </a>
                 </div>
                 <div class="footer-text">
                     <div class="socials">
-                        <div class="socials-container"><div class="telegram"></div></div>
-                        <div class="socials-container"><div class="facebook"></div></div>
-                        <div class="socials-container"><div class="instagram"></div></div>
-                        <div class="socials-container"><div class="x-social"></div></div>
+                        <div class="socials-container"><div class="social-ico telegram"></div></div>
+                        <div class="socials-container"><div class="social-ico facebook"></div></div>
+                        <div class="socials-container"><div class="social-ico instagram"></div></div>
+                        <div class="socials-container"><div class="social-ico x-social"></div></div>
                     </div>
                     <div class="footer-copyright">© Copyright 2025, All Rights Reserved</div>
-                    <div class="footer-caption">Made in Rolling Scopes School</div>
+                    <a href="https://rs.school" target="_blank" class="footer-caption">Made in Rolling Scopes School</a>
                 </div>
             </div>
         </footer>

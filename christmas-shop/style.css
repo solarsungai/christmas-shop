@@ -38,6 +38,10 @@ h1 {
     align-items: center;
 }
 
+.logo:hover {
+    cursor: pointer;
+}
+
 .logo-ico {
     width: 24px;
     height: 24px;
@@ -48,8 +52,19 @@ h1 {
 .navigation {
     width: 29.47%;
     display: flex;
-    justify-content: space-around;
+    align-items: center;
     gap: 8px;
+}
+
+.menu-element {
+    padding: 12px 20px;
+    transition: color 0.5s ease, border-radius 0.5s ease, background-color 0.5s ease;
+}
+
+.menu-element:hover {
+    color: #FF4646;
+    background-color: rgba(255, 70, 70, 0.1);
+    border-radius: 12px;
 }
 
 .logo-text, .menu-element {
@@ -117,7 +132,9 @@ h1 {
     background-color: #181C29;
     border-radius: 20px;
     color: #FFFFFF;
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .about {
@@ -478,6 +495,15 @@ h1 {
     letter-spacing: 0.08em;
     text-transform: uppercase;
     padding-left: 20px;
+    transition: color 0.3s ease;
+}
+
+.card:hover {
+    cursor: pointer;
+}
+
+.card:hover .gift-name {
+    color: #FF4646;
 }
 
 .CTA {
@@ -540,7 +566,6 @@ h1 {
     position: relative;
     margin-bottom: 4px;
 }
-
 
 .timer-section-2::before, .timer-section-3::before,
 .timer-section-4::before {
@@ -633,12 +658,26 @@ h1 {
     line-height: 36.48px;
     letter-spacing: 0.16em;
     text-transform: uppercase;
+    transition: color 0.3s ease;
 }
 
 .contact-appeal {
     font-size: 16px;
     line-height: 24.32px;
     letter-spacing: 0.08em;
+    transition: color 0.3s ease;
+}
+
+.footer-card:hover {
+    cursor: pointer;
+}
+
+.footer-card:hover .contact-text {
+    color: #FF4646;
+}
+
+.footer-card:hover .contact-appeal {
+    color: #FF4646;
 }
 
 .footer-text {
@@ -661,6 +700,7 @@ h1 {
     display: flex;
     justify-content: center;
     align-items: center;
+    transition: color 0.5s ease;
 }
 
 .telegram {
@@ -699,6 +739,15 @@ h1 {
     background-repeat: no-repeat;
 }
 
+.socials-container:hover {
+    cursor: pointer;
+    color: #FF4646;
+}
+
+.socials-container:hover .social-ico {
+    filter: hue-rotate(130deg) saturate(10) brightness(6);
+}
+
 .footer-copyright {
     font-weight: 400;
     font-size: 16px;
@@ -713,12 +762,27 @@ h1 {
     line-height: 24px;
     letter-spacing: 0.05em;
     text-align: center;
+    transition: color 0.5s ease;
+}
+
+.footer-caption:hover {
+    cursor: pointer;
+    color: #FF4646;
+    transition: color 0.3s ease;
 }
 
 
 
 
+/* GIFT PAGE STYLES */
 
+.gifts-menu-element {
+    pointer-events: none;
+    cursor: default;
+    color: #FF4646;
+    background-color: rgba(255, 70, 70, 0.1);
+    border-radius: 12px;
+}
 
 .main-background {
     width: 100%;
@@ -760,8 +824,15 @@ h1 {
     gap: 8px;
 }
 
+.all-tab {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    pointer-events: none;
+    cursor: default;
+}
+
 .tab {
-    padding: 0 20px;
+    padding: 12px 20px;
     font-size: 12px;
     line-height: 15.6px;
     letter-spacing: 0.05em;
