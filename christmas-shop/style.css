@@ -52,6 +52,11 @@ h1 {
     gap: 8px;
 }
 
+.logo-text, .menu-element {
+    line-height: 15.6px;
+    letter-spacing: 0.05em;
+}
+
 .hero {
     width: 100%;
     height: 524px;
@@ -289,7 +294,7 @@ h1 {
 }
 
 .left-button {
-    margin-right: 20px;
+    margin-right: 15px;
 }
 
 .left-button div {
@@ -504,6 +509,8 @@ h1 {
     flex-direction: column;
     align-items: center;
     gap: 20px;
+    box-sizing: border-box;
+    padding-top: 60px;
 }
 
 .CTA-header {
@@ -523,6 +530,7 @@ h1 {
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-top: -12px;
 }
 
 .timer-section-1, .timer-section-2,
@@ -748,11 +756,11 @@ h1 {
     width: 476px;
     height: 40px;
     display: flex;
+    align-items: center;
     gap: 8px;
 }
 
 .tab {
-    height: 100%;
     padding: 0 20px;
     font-size: 12px;
     line-height: 15.6px;
