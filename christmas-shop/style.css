@@ -300,6 +300,9 @@ h1 {
 
 .slider-buttons {
     align-self: flex-end;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .left-button, .right-button {
@@ -307,19 +310,22 @@ h1 {
     height: 56px;
     border: 1px solid #FFFFFF;
     border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     position: relative;
 }
 
 .left-button {
-    margin-right: 15px;
+    margin-right: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
 }
 
 .left-button div {
     position: relative;
     width: 12.5px;
     height: 0.7px;
-    background-color: #FFFFFF;
-    left: 20px;
+    background-color: rgba(255, 255, 255, 0.4);
     display: block;
 }
 
@@ -330,7 +336,7 @@ h1 {
     height: 1px;
     left: -0.5px;
     top: -3px;
-    background-color: #FFFFFF;
+    background-color: rgba(255, 255, 255, 0.4);
     transform: rotate(135deg);
 }
 
@@ -341,7 +347,7 @@ h1 {
     height: 1px;
     left: -0.5px;
     top: 3px;
-    background-color: #FFFFFF;
+    background-color: rgba(255, 255, 255, 0.4);
     transform: rotate(-135deg);
 }
 
@@ -350,7 +356,6 @@ h1 {
     width: 12.5px;
     height: 0.7px;
     background-color: #FFFFFF;
-    left: 20px;
     display: block;
 }
 
