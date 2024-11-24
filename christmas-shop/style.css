@@ -942,6 +942,32 @@ h1 {
         display: flex;
         width: 40px;
         height: 40px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .burger-navigation::before,
+    .burger-navigation::after {
+        content: '';
+        position: absolute;
+        width: 20px;
+        height: 1px;
+        background-color: #181C29;
+    }
+    
+    .burger-navigation::before {
+        transform: translateY(-4px);
+    }
+    
+    .burger-navigation::after {
+        transform: translateY(4px);
+    }
+
+    .gifts-container {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(6, auto);
     }
 }
 
@@ -983,5 +1009,19 @@ h1 {
 
     .CTA-container {
         padding-bottom: 60px;
+    }
+
+    .gifts-container {
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(12, auto);
+        justify-items: center;
+    }
+
+    .main-tabs {
+        width: 100%;
+    }
+
+    .tab {
+        padding: 0 2px;
     }
 }
