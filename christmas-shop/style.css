@@ -53,13 +53,15 @@ h1 {
     display: flex;
     align-items: center;
     gap: 8px;
-    border: 2px solid red;
+}
+
+.burger-navigation {
+    display: none;
 }
 
 .menu-element {
     padding: 12px 20px;
     transition: color 0.5s ease, border-radius 0.5s ease, background-color 0.5s ease;
-    border: 2px solid blue;
 }
 
 .menu-element:hover {
@@ -932,5 +934,54 @@ h1 {
         padding-bottom: 60px;
     }
 
+    .navigation {
+        display: none;
+    }
 
+    .burger-navigation {
+        display: flex;
+        width: 40px;
+        height: 40px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .header-container {
+        width: 95.79%;
+    }
+
+    .about-container {
+        margin: 60px 0;
+        flex-direction: column;
+    }
+
+    .about {
+        height: 100%;
+    }
+
+    .about-text, .about-image {
+        width: 100%;
+    }
+
+    .about-text-container {
+        width: 89%;
+        padding: 60px 0;
+    }
+
+    .about-image {
+        height: 528px;
+    }
+
+    .slider {
+        padding-bottom: 60px;
+    }
+
+    .cards-container {
+        justify-content: center;
+    }
+
+    .CTA-container {
+        padding-bottom: 60px;
+    }
 }
