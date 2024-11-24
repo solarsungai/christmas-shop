@@ -631,6 +631,7 @@ h1 {
     justify-content: center;
     align-items: center;
     gap: 12px;
+    border-radius: 20px;
 }
 
 .contact-image-1, .contact-image-2,
@@ -774,7 +775,6 @@ h1 {
 
 
 
-
 /* GIFT PAGE STYLES */
 
 .gifts-menu-element {
@@ -884,4 +884,53 @@ h1 {
 
 .purpose-6, .purpose-8, .purpose-11, .purpose-12 {
     color: #FF43F7;
+}
+
+
+/* MEDIA REQUEST STYLES */
+
+@media (max-width: 768px) {
+
+    .about-text-container {
+        margin-right: 0;
+    }
+
+    .slider-container {
+        width: 98%;
+    }
+
+    .best-gifts {
+        height: 100%;
+        padding-bottom: 60px;
+    }
+
+    .cards-container {
+        flex-wrap: wrap;
+    }
+
+    .footer {
+        height: 100%;
+    }
+
+    .footer-container {
+        width: 98%;
+        height: 100%;
+    }
+
+    .footer-cards {
+        flex-direction: column;
+        height: 100%;
+        padding-top: 60px;
+    }
+
+    .footer-card {
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    .footer-text {
+        padding-bottom: 60px;
+    }
+
+
 }
