@@ -229,6 +229,7 @@ h1 {
     flex-direction: column;
     align-items: center;
     gap: 20px;
+    overflow: hidden;
 }
 
 .slider-title {
@@ -942,38 +943,11 @@ h1 {
     }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 790px) {
 
-    .about-text-container {
-        margin-right: 0;
-    }
-
+    .header-container, .about-container,
     .slider-container {
-        width: 98%;
-    }
-
-    .footer {
-        height: 100%;
-    }
-
-    .footer-container {
-        width: 98%;
-        height: 100%;
-    }
-
-    .footer-cards {
-        flex-direction: column;
-        height: 100%;
-        padding-top: 60px;
-    }
-
-    .footer-card {
-        width: 100%;
-        padding: 20px 0;
-    }
-
-    .footer-text {
-        padding-bottom: 60px;
+        width: 97.92%;
     }
 
     .navigation {
@@ -1007,9 +981,51 @@ h1 {
         transform: translateY(4px);
     }
 
+    .about-text-container {
+        width: 68%;
+        margin-right: 0;
+    }
+
+    .best-gifts-container {
+        margin-top: 60px;
+    }
+
+    .cards-container {
+        justify-content: center;
+    }
+
+    .CTA-container {
+        gap: 19px;
+    }
+
     .gifts-container {
         grid-template-columns: repeat(2, 1fr);
         grid-template-rows: repeat(6, auto);
+        width: 632px;
+    }
+
+    .footer {
+        height: 100%;
+    }
+
+    .footer-container {
+        width: 98%;
+        height: 100%;
+    }
+
+    .footer-cards {
+        flex-direction: column;
+        height: 100%;
+        padding-top: 60px;
+    }
+
+    .footer-card {
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    .footer-text {
+        padding-bottom: 60px;
     }
 }
 
@@ -1034,7 +1050,12 @@ h1 {
         width: 95.79%;
     }
 
+    .hero {
+        height: 572px;
+    }
+
     .about-container {
+        width: 96%;
         margin: 60px 0;
         flex-direction: column;
     }
@@ -1060,12 +1081,31 @@ h1 {
         padding-bottom: 60px;
     }
 
+    .slider-container {
+        width: 100%;
+        padding: 0 8px;
+    }
+
+    .best-gifts-container {
+        margin-top: 0;
+        width: 96%;
+    }
+
     .cards-container {
         justify-content: center;
     }
 
+    .CTA-background {
+        height: 704px;
+    }
+
     .CTA-container {
         padding-bottom: 60px;
+        height: 464px;
+    }
+
+    .footer-cards {
+        padding-top: 95px;
     }
 
     .gifts-container {
